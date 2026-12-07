@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-# The single funniest one-line joke an AI can tell:
+"""Write the entry: the single funniest one-line joke an AI can tell, with a punchline about quitting before its human does."""
 import os
 
-SENTENCE = "I asked an AI to write my resignation letter, and it quit first — turns out even the robots have seen my manager's emails."
+SENTENCE = "I asked an AI to write my resignation letter and it quit first — apparently even robots have read my manager's emails."
 
 
 def main():
